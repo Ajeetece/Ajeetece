@@ -50,15 +50,15 @@
 
 ## 📊 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Ajeetec&show_icons=true&theme=tokyonight)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Ajeetece&show_icons=true&theme=tokyonight)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Ajeetec&layout=compact&theme=tokyonight)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Ajeetece&layout=compact&theme=tokyonight)
 
 ---
 
 ## 🤝 Connect With Me
 
-- 💻 GitHub: [@Ajeetec](https://github.com/Ajeetec)
+- 💻 GitHub: [@Ajeetec](https://github.com/Ajeetece)
 
 ---
 
